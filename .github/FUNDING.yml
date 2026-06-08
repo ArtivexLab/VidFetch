@@ -1,0 +1,8 @@
+# GitHub Sponsorship Configuration
+# Place this file in: .github/FUNDING.yml
+
+# Custom donation URLs (Max 4)
+custom: [
+  'https://artivexlabs.gumroad.com/', 
+  'https://linktr.ee/artivexlabs'
+]
