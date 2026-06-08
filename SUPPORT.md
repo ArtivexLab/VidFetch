@@ -10,9 +10,9 @@ Your contributions directly help me *upgrade my development hardware* and keep c
 
 ## 💳 Option 1: Credit Card / Debit Card (Visa, Mastercard, etc.)
 
-You can support or "pay what you want" securely via our digital store on *Gumroad*:
+You can support or "pay what you want" securely via *PayPal*:
 
-👉 *[Support on Gumroad](https://artivexlabs.gumroad.com/)*
+👉 [Support via PayPal](https://www.paypal.com/ncp/payment/HQFZGZTZAEHHE)
 
 ---
 
